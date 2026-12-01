@@ -64,15 +64,16 @@ h1, h2, h3 { line-height: 1.16; }
 .contact-channels a { min-height: 68px; }
 
 .preview-toolbar { border-bottom: 1px solid var(--line); background: var(--surface); }
-.preview-toolbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 18px; }
+.preview-toolbar-inner { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: end; gap: 28px; padding-block: 14px; }
 .preview-intro strong { display: block; font-family: var(--heading-font); font-size: 18px; }
 .preview-intro p { margin-top: 2px; color: var(--muted); font-size: 14px; line-height: 1.4; }
-.preview-controls { display: flex; flex-wrap: wrap; gap: 16px; }
+.preview-controls { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, .85fr); gap: 12px; }
 .preview-field { display: grid; gap: 4px; }
 .preview-field label { font-size: 14px; font-weight: 700; }
-.preview-field select { min-height: 46px; max-width: min(100%, 330px); padding: 8px 34px 8px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--text); font-size: 15px; }
+.preview-field select { width: 100%; min-height: 46px; padding: 8px 34px 8px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--text); font-size: 15px; }
 
-.hero-layout { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: clamp(32px, 5vw, 64px); align-items: center; }
+.hero-inner { padding-block: clamp(56px, 6vw, 80px); }
+.hero-layout { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: clamp(32px, 5vw, 64px); align-items: start; }
 .hero-copy { min-width: 0; }
 .hero h1 { max-width: 620px; margin-top: 0; font-size: clamp(38px, 4.1vw, 56px); letter-spacing: -.025em; }
 .lead { max-width: 58ch; margin-top: 22px; font-size: 20px; line-height: 1.6; }
@@ -82,7 +83,7 @@ h1, h2, h3 { line-height: 1.16; }
 .hero-visual figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; line-height: 1.4; }
 
 @media (max-width: 940px) {
-  .preview-toolbar-inner { align-items: stretch; flex-direction: column; gap: 14px; }
+  .preview-toolbar-inner { grid-template-columns: 1fr; align-items: stretch; gap: 14px; }
   .hero-layout { grid-template-columns: 1fr; gap: 34px; }
   .hero-visual img { aspect-ratio: 16 / 9; }
 }
