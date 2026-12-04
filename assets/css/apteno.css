@@ -145,6 +145,8 @@ h1, h2, h3 { font-family: "JetBrains Mono", Consolas, monospace; font-weight: 70
 .parent-company img { width: 72px; height: 72px; border: 1px solid #52616a; border-radius: 50%; }
 .footer-fine { display: flex; justify-content: space-between; gap: 20px; margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--footer-muted); font-size: 12px; line-height: 1.5; }
 .footer-fine a { color: var(--footer-link); }
+.footer-fine .basic-link { font-size: 14px; font-weight: 700; }
+.footer-fine .basic-link a { color: var(--text); }
 
 @media (max-width: 760px) {
   html { scroll-padding-top: 16px; }
